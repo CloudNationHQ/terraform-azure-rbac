@@ -3,7 +3,7 @@ module github.com/cloudnationhq/terraform-azure-rbac
 go 1.26
 
 require (
-	github.com/cloudnationhq/az-cn-go-validor v1.19.0
+	github.com/cloudnationhq/az-cn-go-validor v1.20.0
 	github.com/gruntwork-io/terratest v0.56.0 // indirect
 )
 
